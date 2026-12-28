@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exercise 3: CSS form with div, ul and li</title>
+  <!-- Loads the styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- The whole page: a 1000px wide box in the middle of the window -->
+  <div class="page">
+
+    <!-- Top bar: logo on the left, contact details on the right -->
+    <div class="header">
+      <img src="vinsol-logo.png" alt="Vinsol: Empowering Solutions" width="193" height="68">
+
+      <ul class="contact">
+        <li>Email us at: <a href="mailto:sales@vinsol.com">sales@vinsol.com</a></li>
+        <li>Skype: <a href="#">Vinsol</a></li>
+      </ul>
+    </div>
+
+    <!-- The form, 550px wide and centred -->
+    <form class="form">
+      <h1>Please fill the form below</h1>
+
+      <!-- The grey box: each li is one row -->
+      <ul class="form-box">
+        <li>
+          <label class="name" for="first-name">First Name</label>
+          <input class="text-box" type="text" id="first-name">
+        </li>
+
+        <li>
+          <label class="name" for="last-name">Last Name</label>
+          <input class="text-box" type="text" id="last-name">
+        </li>
+
+        <li>
+          <label class="name" for="email">Email Address</label>
+          <input class="text-box" type="email" id="email">
+        </li>
+
+        <li>
+          <label class="name" for="password">Password</label>
+          <input class="text-box" type="password" id="password">
+        </li>
+
+        <!-- Both radio buttons share name="gender", so only one can be chosen -->
+        <li>
+          <div class="name">Gender</div>
+          <label class="choice"><input type="radio" name="gender" checked> Male</label>
+          <label class="choice"><input type="radio" name="gender"> Female</label>
+        </li>
+
+        <li>
+          <label class="name" for="day">Date of Birth</label>
+          <select id="day">
+            <option>DD</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+            <option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option><option>16</option>
+            <option>17</option><option>18</option><option>19</option><option>20</option><option>21</option><option>22</option><option>23</option><option>24</option>
+            <option>25</option><option>26</option><option>27</option><option>28</option><option>29</option><option>30</option><option>31</option>
+          </select>
+          <select aria-label="Month of birth">
+            <option>MM</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option>
+            <option>9</option><option>10</option><option>11</option><option>12</option>
+          </select>
+          <select aria-label="Year of birth">
+            <option>YY</option>
+            <option>1970</option><option>1971</option><option>1972</option><option>1973</option><option>1974</option><option>1975</option><option>1976</option><option>1977</option>
+            <option>1978</option><option>1979</option><option>1980</option><option>1981</option><option>1982</option><option>1983</option><option>1984</option><option>1985</option>
+            <option>1986</option><option>1987</option><option>1988</option><option>1989</option><option>1990</option><option>1991</option><option>1992</option><option>1993</option>
+            <option>1994</option><option>1995</option><option>1996</option><option>1997</option><option>1998</option><option>1999</option><option>2000</option><option>2001</option>
+            <option>2002</option><option>2003</option><option>2004</option><option>2005</option><option>2006</option><option>2007</option><option>2008</option><option>2009</option>
+            <option>2010</option>
+          </select>
+        </li>
+
+        <li>
+          <label class="name" for="address">Address</label>
+          <textarea id="address"></textarea>
+        </li>
+
+        <!-- type="button" does nothing yet, because there is no server to send the form to -->
+        <li class="button-row">
+          <button type="button">Submit Details</button>
+        </li>
+      </ul>
+    </form>
+
+  </div>
+
+</body>
+</html>
