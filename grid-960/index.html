@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>12 column grid, 960px</title>
+  <!-- Loads the styles. style.css is made from style.less -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- The grid: 12 columns, 960px wide. The number in each box is how many columns it takes -->
+  <main class="grid">
+
+    <!-- Row 1 -->
+    <header class="column-12">12</header>
+
+    <!-- Row 2 -->
+    <section class="column-11">11</section>
+    <aside class="column-1">1</aside>
+
+    <!-- Rows 3 and 4: the "tall" box takes both rows -->
+    <section class="column-8">8</section>
+    <aside class="column-4 tall">4</aside>
+    <article class="column-4">4</article>
+    <article class="column-2">2</article>
+    <article class="column-2">2</article>
+
+    <!-- Row 5 -->
+    <section class="column-6">6</section>
+    <article class="column-3">3</article>
+    <article class="column-3 red-text">3</article>
+
+    <!-- Row 6 -->
+    <footer class="column-9">9</footer>
+    <aside class="column-3 blue-text">3</aside>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+/* Made from style.less by the LESS compiler. Change style.less, not this file. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, 60px);
+  grid-auto-rows: 102px;
+  gap: 20px;
+  width: 960px;
+  margin: 0 auto;
+  padding: 10px;
+}
+.grid > * {
+  border: 1px solid #000000;
+  border-radius: 5px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-bottom: 10px;
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 60px;
+}
+.column-12 {
+  grid-column: span 12;
+  background-color: #000000;
+  color: #ffff00;
+}
+.column-11 {
+  grid-column: span 11;
+  background-color: #ff0000;
+  color: #000000;
+}
+.column-9 {
+  grid-column: span 9;
+  background-color: #ff6347;
+  color: #00ffff;
+}
+.column-8 {
+  grid-column: span 8;
+  background-color: #00ffff;
+  color: #008000;
+}
+.column-6 {
+  grid-column: span 6;
+  background-color: #ff00ff;
+  color: #00ffff;
+}
+.column-4 {
+  grid-column: span 4;
+  background-color: #008000;
+  color: #ffffff;
+}
+.column-3 {
+  grid-column: span 3;
+  background-color: #808080;
+  color: #80ff00;
+}
+.column-2 {
+  grid-column: span 2;
+  background-color: #ffff00;
+  color: #000000;
+}
+.column-1 {
+  grid-column: span 1;
+  background-color: #000000;
+  color: #ff0000;
+}
+.tall {
+  grid-row: span 2;
+}
+.red-text {
+  color: #ff0000;
+}
+.blue-text {
+  color: #0000ff;
+}
