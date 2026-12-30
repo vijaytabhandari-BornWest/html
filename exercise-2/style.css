@@ -5,13 +5,13 @@
   box-sizing: border-box;
 }
 
-/* One font for the whole page */
+
 body {
   font-family: Tahoma, Verdana, sans-serif;
   color: black;
 }
 
-/* 250px sidebar + 750px content = 1000px, centred in the window */
+
 .page {
   width: 1000px;
   margin: 0 auto;
