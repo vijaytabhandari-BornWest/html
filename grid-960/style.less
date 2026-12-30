@@ -1,4 +1,3 @@
-// ---------- Variables: change a value here and it changes everywhere ----------
 
 // Sizes
 @columns: 12;
@@ -20,31 +19,28 @@
 @color-tomato: #ff6347;
 @color-blue: #0000ff;
 
-// ---------- Mixins: reusable styles, like a function ----------
 
-// Rounded border. The radius is 5px if no value is given
+
 .rounded-border(@radius: 5px) {
   border: 1px solid @color-black;
   border-radius: @radius;
 }
 
-// One box: how many columns it takes, its background and its text colour
+
 .column(@count, @background, @text) {
   grid-column: span @count;
   background-color: @background;
   color: @text;
 }
 
-// ---------- Page ----------
 
-// Removes the browser's own spacing, and counts padding and border inside each width
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-// 12 columns with a gutter between them, and half a gutter around the outside
+
 .grid {
   display: grid;
   grid-template-columns: repeat(@columns, @columnWidth);
@@ -54,11 +50,10 @@
   margin: 0 auto;
   padding: (@gutter / 2);
 
-  // Every box directly inside the grid: rounded border, number in the middle
+ 
   > * {
     .rounded-border();
     display: flex;
-    justify-content: center;
     align-items: center;
     padding-bottom: 10px; // Lifts the number a little, as in the design
     font-family: Helvetica, Arial, sans-serif;
@@ -66,7 +61,6 @@
   }
 }
 
-// ---------- Boxes ----------
 
 .column-12 { .column(12, @color-black, @color-yellow); }
 .column-11 { .column(11, @color-red, @color-black); }
@@ -78,9 +72,7 @@
 .column-2 { .column(2, @color-yellow, @color-black); }
 .column-1 { .column(1, @color-black, @color-red); }
 
-// The big green box is 2 rows high
 .tall { grid-row: span 2; }
 
-// Two of the gray boxes have a different text colour
 .red-text { color: @color-red; }
 .blue-text { color: @color-blue; }
