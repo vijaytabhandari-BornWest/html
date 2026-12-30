@@ -144,3 +144,20 @@ button {
   border: 1px solid #a10200;
   cursor: pointer;
 }
+
+/* Button colour on hover */
+button:hover {
+  background-color: #a10200;
+}
+
+/* Underline links on hover */
+.contact a:hover {
+  text-decoration: underline;
+}
+
+/* Blue line around the field in use */
+.text-box:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #045198;
+}
